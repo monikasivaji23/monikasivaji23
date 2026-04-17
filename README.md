@@ -1,27 +1,26 @@
-# Hi 👋 I'm Monika Prasad N
-
+# Hi 👋 I'm Monika S
 🎓 B.E. Computer Science and Engineering (2027)  
 📍 Chennai, India  
 
 ## 💻 Skills
 - Python, Java (Basics)
-- HTML, CSS, JavaScript
+- HTML, CSS
 - MySQL
 - Machine Learning (Basics)
 
 ## 🚀 Projects
-🔹 Speech Emotion Recognition using Deep Learning  
-🔹 Crime Record Management System  
+🔹  Forecasting crime: A New perspective on mapping Chicago’s Crime patterns
+🔹   Quantitative Spiral Trajectory Analysis for Parkinson’s Disease Identification Using Machine Learning
 
 ## 🏢 Internship
 - NSIC, Guindy – Machine Learning with Python  
 
 ## 📜 Certifications
 - NPTEL: Privacy & Security in Online Social Media  
-- MSA Course – Apollo  
+  
 
 ## 🏆 Achievements
 - Presented paper at National Conference (SIMATS)
 
 ## 📫 Contact
-📧 monikaprasadn@gmail.com
+📧 monikasivaji23@gmail.com 
